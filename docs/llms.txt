@@ -1,0 +1,5 @@
+# CN Thesis Checker & GB/T 7714 Formatter
+> Free online GB/T 7714 reference formatter & Chinese thesis formatting checklist.
+- [Live Web App](https://misaka-mis.github.io/cn-thesis-checker/)
+- [GitHub Repo (MIT)](https://github.com/misaka-mis/cn-thesis-checker)
+- [Pro LaTeX + Checklist](https://afdian.com/a/dismuse)

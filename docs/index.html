@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>中文毕业论文格式自检 &amp; GB/T 7714 参考文献生成器</title>
+  <meta name="description" content="免费在线生成标准 GB/T 7714 中文期刊参考文献格式，附本科/研究生毕业论文 7 大高频扣分项自检清单。" />
+  <meta name="keywords" content="GBT7714参考文献格式,毕业论文排版,论文格式自检,LaTeX中文论文模板" />
+  <style>
+    body{font-family:system-ui,"Microsoft YaHei",sans-serif;margin:0;background:#0f172a;color:#f8fafc;padding:24px;line-height:1.6}
+    .wrap{max-width:860px;margin:0 auto}.card{background:#1e293b;border:1px solid #334155;border-radius:14px;padding:22px;margin-bottom:18px}
+    h1{margin:0 0 8px;font-size:24px;color:#34d399}input{width:100%;box-sizing:border-box;padding:8px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#f8fafc;margin-bottom:8px}
+    .btn{display:inline-block;background:#16a34a;color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700;border:0;cursor:pointer;margin:4px 6px 4px 0}.btn.sec{background:#334155}
+    pre{background:#0f172a;padding:12px;border-radius:8px;overflow-x:auto}
+  </style>
+</head>
+<body><div class="wrap">
+  <div class="card">
+    <h1>中文毕业论文格式自检 &amp; GB/T 7714 生成器</h1>
+    <p>1 秒生成标准国标 GB/T 7714 参考文献条目，排查奇偶页眉、三线表、交叉引用等高频扣分点。</p>
+    <a class="btn" href="https://afdian.com/a/dismuse" target="_blank">获取完整自检打分表 + XeLaTeX 模板 + 避坑手册（¥2.99 起）</a>
+    <a class="btn sec" href="https://github.com/misaka-mis/cn-thesis-checker" target="_blank">GitHub 开源 (MIT)</a>
+  </div>
+  <div class="card">
+    <h2>GB/T 7714 期刊文献一键格式化</h2>
+    <input id="a" value="张三" placeholder="作者" oninput="fmt()"/>
+    <input id="t" value="大模型Agent研究综述" placeholder="文章标题" oninput="fmt()"/>
+    <input id="j" value="计算机学报" placeholder="期刊名称" oninput="fmt()"/>
+    <input id="y" value="2026" placeholder="年份" oninput="fmt()"/>
+    <input id="v" value="49(1)" placeholder="卷(期)" oninput="fmt()"/>
+    <button class="btn" onclick="navigator.clipboard.writeText(document.getElementById('out').textContent)">一键复制</button>
+    <pre id="out"></pre>
+  </div>
+</div>
+<script>
+function fmt(){
+  const a=document.getElementById('a').value,t=document.getElementById('t').value,j=document.getElementById('j').value,y=document.getElementById('y').value,v=document.getElementById('v').value;
+  document.getElementById('out').textContent=`${a}. ${t}[J]. ${j}, ${y}${v?', '+v:''}.`;
+}
+fmt();
+</script></body></html>
